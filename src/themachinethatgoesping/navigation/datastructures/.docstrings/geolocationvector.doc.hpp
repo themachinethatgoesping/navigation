@@ -43,29 +43,110 @@
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_GeolocationVector = R"doc(A class to store a vector of Geolocation elements with timestamps.)doc";
 
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_GeolocationVector_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_GeolocationVector_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_GeolocationVector_from_stream = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_GeolocationVector_get_pitch =
 R"doc(Get all pitch values as a vector
+
 Returns:
-    vector of pitch values in degrees)doc";
+    vector of pitch values in degrees
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_GeolocationVector_get_roll =
 R"doc(Get all roll values as a vector
+
 Returns:
-    vector of roll values in degrees)doc";
+    vector of roll values in degrees
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_GeolocationVector_get_yaw =
 R"doc(Get all yaw values as a vector
+
 Returns:
-    vector of yaw values in degrees)doc";
+    vector of yaw values in degrees
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_GeolocationVector_get_z =
 R"doc(Get all z values (depth) as a vector
+
 Returns:
-    vector of z values in meters (positive downwards))doc";
+    vector of z values in meters (positive downwards)
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_GeolocationVector_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_GeolocationVector_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_GeolocationVector_printer = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_GeolocationVector_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_GeolocationVector_to_stream = R"doc()doc";
 

@@ -43,8 +43,10 @@
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector =
 R"doc(A base template class to store a vector of data elements with
-timestamps. Provides direct access to internal vectors via const and
-non-const references.
+timestamps.
+
+Provides direct access to internal vectors via const and non-const
+references.
 
 Template Args:
     T_DataType: The type of data elements stored (e.g., Geolocation,
@@ -55,32 +57,44 @@ static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_Data
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_DataVector_2 =
 R"doc(Construct a DataVector with pre-allocated capacity
+
 Args:
-    capacity: number of elements to reserve)doc";
+    capacity: number of elements to reserve
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_DataVector_3 =
 R"doc(Construct a DataVector from existing data
+
 Args:
     timestamps: vector of timestamps
-    data: vector of data elements (must be same size as timestamps))doc";
+    data: vector of data elements (must be same size as timestamps)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_add_base_info_to_printer = R"doc(Helper for derived class printer)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_at =
 R"doc(Get data element at index
+
 Args:
     index: position in the vector
 
 Returns:
-    const reference to data element)doc";
+    const reference to data element
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_at_2 =
 R"doc(Get data element at index (non-const)
+
 Args:
     index: position in the vector
 
 Returns:
-    reference to data element)doc";
+    reference to data element
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_clear = R"doc(Clear all elements)doc";
 
@@ -88,23 +102,35 @@ static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_Data
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_data_2 =
 R"doc(Get non-const reference to data vector
+
 Returns:
-    reference to data elements)doc";
+    reference to data elements
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_empty =
 R"doc(Check if the vector is empty
+
 Returns:
-    true if no elements are stored)doc";
+    true if no elements are stored
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_get_data =
 R"doc(Get const reference to data vector
+
 Returns:
-    const reference to data elements)doc";
+    const reference to data elements
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_get_timestamps =
 R"doc(Get const reference to timestamps vector
+
 Returns:
-    const reference to timestamps)doc";
+    const reference to timestamps
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_operator_eq = R"doc()doc";
 
@@ -114,33 +140,48 @@ static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_Data
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_reserve =
 R"doc(Reserve capacity for n elements
+
 Args:
-    n: number of elements to reserve space for)doc";
+    n: number of elements to reserve space for
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_resize =
 R"doc(Resize the vectors
+
 Args:
-    n: new size)doc";
+    n: new size
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_size =
 R"doc(Get the number of elements
+
 Returns:
-    size_t number of elements stored)doc";
+    size_t number of elements stored
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_timestamp_at =
 R"doc(Get timestamp at index
+
 Args:
     index: position in the vector
 
 Returns:
-    timestamp value)doc";
+    timestamp value
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_timestamps = R"doc(timestamps in seconds since epoch)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_timestamps_2 =
 R"doc(Get non-const reference to timestamps vector
+
 Returns:
-    reference to timestamps)doc";
+    reference to timestamps
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_DataVector_write_to_stream = R"doc(Write base data to stream (for derived class to_stream))doc";
 

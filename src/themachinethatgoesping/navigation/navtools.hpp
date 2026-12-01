@@ -775,5 +775,6 @@ constexpr std::string epsg_wgs84();
 } // namespace navigation
 } // namespace themachinethatgoesping
 
+// IGNORE_DOC:mkd_doc_Option
 extern template class themachinethatgoesping::tools::classhelper::Option<
     themachinethatgoesping::navigation::navtools::t_latlon_format>;

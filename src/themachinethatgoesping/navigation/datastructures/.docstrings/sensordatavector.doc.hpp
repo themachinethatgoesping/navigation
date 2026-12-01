@@ -43,34 +43,118 @@
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataVector = R"doc(A class to store a vector of Sensordata elements with timestamps.)doc";
 
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataVector_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataVector_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataVector_from_stream = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataVector_get_depths =
 R"doc(Get all depth values as a vector
+
 Returns:
-    vector of depth values in meters (positive downwards))doc";
+    vector of depth values in meters (positive downwards)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataVector_get_headings =
 R"doc(Get all heading values as a vector
+
 Returns:
-    vector of heading values in degrees)doc";
+    vector of heading values in degrees
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataVector_get_heaves =
 R"doc(Get all heave values as a vector
+
 Returns:
-    vector of heave values in meters)doc";
+    vector of heave values in meters
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataVector_get_pitches =
 R"doc(Get all pitch values as a vector
+
 Returns:
-    vector of pitch values in degrees)doc";
+    vector of pitch values in degrees
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataVector_get_rolls =
 R"doc(Get all roll values as a vector
+
 Returns:
-    vector of roll values in degrees)doc";
+    vector of roll values in degrees
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataVector_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataVector_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataVector_printer = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataVector_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataVector_to_stream = R"doc()doc";
 

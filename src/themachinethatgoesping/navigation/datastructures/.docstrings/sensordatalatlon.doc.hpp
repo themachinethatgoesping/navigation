@@ -54,11 +54,15 @@ object
 Args:
     data: 
     latitude: in °, positive northwards
-    longitude: in °, positive eastwards)doc";
+    longitude: in °, positive eastwards
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataLatLon_SensordataLatLon_3 =
 R"doc(Construct an SensordataLatLon object from an existing SensordataUTM
-object (this allows for explicit conversion from SensordataUTM class))doc";
+object (this allows for explicit conversion from SensordataUTM class)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataLatLon_SensordataLatLon_4 =
 R"doc(Construct a new SensordataLatLon object
@@ -71,9 +75,51 @@ Args:
            upwards
     heading: in °, 0° is north, 90° is east
     pitch: in °, positive means bow up
-    roll: in °, positive means port up)doc";
+    roll: in °, positive means port up
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataLatLon_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataLatLon_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataLatLon_from_stream = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataLatLon_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataLatLon_latitude = R"doc(in °, positive northwards)doc";
 
@@ -86,11 +132,42 @@ Args:
     rhs: 
 
 Returns:
-    true if equal false if not equal)doc";
+    true if equal false if not equal
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataLatLon_operator_ne = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataLatLon_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataLatLon_printer = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataLatLon_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataLatLon_to_stream = R"doc()doc";
 

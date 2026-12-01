@@ -52,14 +52,25 @@ R"doc(Construct a new i navigationinterpolator interface
 Args:
     sensor_configuration: sensor configuration used for this
                           navigation interpolator
-    extrapolation_mode: extrapolate, fail or nearest)doc";
+    extrapolation_mode: extrapolate, fail or nearest
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_NavigationInterpolatorLocal_2 =
 R"doc(Construct a new Navigation Interpolator Lat Lon object from a base
 Interpolator
 
 Args:
-    base: Base I_NavigationInterpolator object)doc";
+    base: Base I_NavigationInterpolator object
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_class_name = R"doc()doc";
 
@@ -73,7 +84,9 @@ Args:
 
 Returns:
     data structure that contains the position of the target in the
-    world coordinate system)doc";
+    world coordinate system
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_compute_target_position_2 =
 R"doc(Compute the position of the target "target_id" for multiple timestamps
@@ -86,7 +99,9 @@ Args:
               Default is 1
 
 Returns:
-    GeolocationLocalVector containing positions for all timestamps)doc";
+    GeolocationLocalVector containing positions for all timestamps
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_compute_target_position_3 =
 R"doc(Compute the position of the target "target_id" for multiple timestamps
@@ -99,7 +114,25 @@ Args:
               Default is 1
 
 Returns:
-    GeolocationLocalVector containing positions for all timestamps)doc";
+    GeolocationLocalVector containing positions for all timestamps
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_from_stream = R"doc()doc";
 
@@ -120,10 +153,12 @@ Args:
 
 Returns:
     xt::xtensor<double, 1> Array of timestamps that are common to all
-       specified sensors
+    specified sensors
 
 Raises:
-    std::invalid_argument: if an unknown sensor name is specified)doc";
+    std::invalid_argument: if an unknown sensor name is specified
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_get_sensor_data =
 R"doc(Interpolate the saved sensor data for a specified timestamp stamp
@@ -133,7 +168,9 @@ Args:
 
 Returns:
     data structure that contains the sensor data interpolated for the
-    given timestamp stamp)doc";
+    given timestamp stamp
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_get_sensor_data_2 =
 R"doc(Interpolate the saved sensor data for multiple timestamps (vectorized)
@@ -144,7 +181,9 @@ Args:
               Default is 1
 
 Returns:
-    SensordataLocalVector containing sensor data for all timestamps)doc";
+    SensordataLocalVector containing sensor data for all timestamps
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_get_sensor_data_3 =
 R"doc(Interpolate the saved sensor data for multiple timestamps (xtensor
@@ -156,7 +195,26 @@ Args:
               Default is 1
 
 Returns:
-    SensordataLocalVector containing sensor data for all timestamps)doc";
+    SensordataLocalVector containing sensor data for all timestamps
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_interpolator_easting = R"doc(interpolator for the easting data)doc";
 
@@ -164,7 +222,9 @@ static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpola
 R"doc(direct reference to the easting interpolator object
 
 Returns:
-    interpolator_easting&)doc";
+    interpolator_easting&
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_interpolator_easting_3 = R"doc()doc";
 
@@ -174,7 +234,9 @@ static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpola
 R"doc(direct reference to the northing interpolator object
 
 Returns:
-    interpolator_northing&)doc";
+    interpolator_northing&
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_interpolator_northing_3 = R"doc()doc";
 
@@ -184,6 +246,21 @@ static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpola
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_operator_ne = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_printer = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_set_data_position =
@@ -192,10 +269,12 @@ R"doc(Set the data of the position system (northing, easting)
 Args:
     timestamp: in seconds since epoch
     northing: northing in meters
-    easting: easting in meters)doc";
+    easting: easting in meters
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_set_data_position_2 =
-R"doc(Set the data of the position system (northing, easting) and the
+R"doc(@briefSet the data of the position system (northing, easting) and the
 offsets of the position system
 
 Args:
@@ -205,10 +284,12 @@ Args:
     name: of the position system
     offset_x: in m, positive forward
     offset_y: in m, positive starboard
-    offset_z: in m, positive down)doc";
+    offset_z: in m, positive down
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_set_data_position_3 =
-R"doc(Set the data of the position system (northing, easting) and the
+R"doc(@briefSet the data of the position system (northing, easting) and the
 offsets of the position system
 
 Args:
@@ -216,13 +297,31 @@ Args:
     northing: in meters
     easting: in meters
     sensor_offsets: structure containing the offsets of the position
-                    system)doc";
+                    system
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_set_extrapolation_mode =
 R"doc(Set the extrapolation mode for all interpolators
 
 Args:
-    extrapolation_mode: extrapolate, fail or nearest)doc";
+    extrapolation_mode: extrapolate, fail or nearest
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLocal_to_stream = R"doc()doc";
 

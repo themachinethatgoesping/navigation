@@ -54,14 +54,24 @@ R"doc(Construct a new i navigationinterpolator interface
 Args:
     sensor_configuration: sensor configuration used for this
                           navigation interpolator
-    extrapolation_mode: extrapolate, fail or nearest)doc";
+    extrapolation_mode: extrapolate, fail or nearest
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_NavigationInterpolatorLatLon_2 =
 R"doc(Construct a new Navigation Interpolator Lat Lon object from a base
 Interpolator
 
 Args:
-    base: Base I_NavigationInterpolator object)doc";
+    base: Base I_NavigationInterpolator object
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_binary_hash =
+R"doc(Cached binary hash: avoids re-serializing the entire object on every
+flyweight lookup.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_class_name = R"doc()doc";
 
@@ -75,7 +85,9 @@ Args:
 
 Returns:
     data structure that contains the position of the target in the
-    world coordinate system)doc";
+    world coordinate system
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_compute_target_position_2 =
 R"doc(Compute the position of the target "target_id" for multiple timestamps
@@ -88,7 +100,9 @@ Args:
               Default is 1
 
 Returns:
-    GeolocationLatLonVector containing positions for all timestamps)doc";
+    GeolocationLatLonVector containing positions for all timestamps
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_compute_target_position_3 =
 R"doc(Compute the position of the target "target_id" for multiple timestamps
@@ -101,12 +115,32 @@ Args:
               Default is 1
 
 Returns:
-    GeolocationLatLonVector containing positions for all timestamps)doc";
+    GeolocationLatLonVector containing positions for all timestamps
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_finalize =
 R"doc(Sort and rebuild all interpolators after deferred merging.
 
-Call once after all merge_unfinalized() calls are complete.)doc";
+Call once after all merge_unfinalized() calls are complete.
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_from_stream = R"doc()doc";
 
@@ -127,7 +161,9 @@ Args:
 
 Returns:
     xt::xtensor<double, 1> Array of timestamps that are common to all
-       specified sensors)doc";
+    specified sensors
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_get_sensor_data =
 R"doc(Interpolate the saved sensor data for a specified timestamp stamp
@@ -137,7 +173,9 @@ Args:
 
 Returns:
     data structure that contains the sensor data interpolated for the
-    given timestamp stamp)doc";
+    given timestamp stamp
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_get_sensor_data_2 =
 R"doc(Interpolate the saved sensor data for multiple timestamps (vectorized)
@@ -148,7 +186,9 @@ Args:
               Default is 1
 
 Returns:
-    SensordataLatLonVector containing sensor data for all timestamps)doc";
+    SensordataLatLonVector containing sensor data for all timestamps
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_get_sensor_data_3 =
 R"doc(Interpolate the saved sensor data for multiple timestamps (xtensor
@@ -160,7 +200,26 @@ Args:
               Default is 1
 
 Returns:
-    SensordataLatLonVector containing sensor data for all timestamps)doc";
+    SensordataLatLonVector containing sensor data for all timestamps
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_interpolator_latitude = R"doc(interpolator for the latitude data)doc";
 
@@ -168,7 +227,9 @@ static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpola
 R"doc(direct reference to the latitude interpolator object
 
 Returns:
-    interpolator_latitude&)doc";
+    interpolator_latitude&
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_interpolator_latitude_3 = R"doc()doc";
 
@@ -178,7 +239,9 @@ static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpola
 R"doc(direct reference to the longitude interpolator object
 
 Returns:
-    interpolator_longitude&)doc";
+    interpolator_longitude&
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_interpolator_longitude_3 = R"doc()doc";
 
@@ -189,7 +252,9 @@ R"doc(Merge data without sorting or rebuilding splines (deferred merge).
 
 Appends raw data from other. Call finalize() after all
 merge_unfinalized() calls. Much faster than merge() when combining
-many interpolators.)doc";
+many interpolators.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_operator_call =
 R"doc(Compute the position of the target "target_id" based on the sensor
@@ -201,7 +266,9 @@ Args:
 
 Returns:
     data structure that contains the position of the target in the
-    world coordinate system)doc";
+    world coordinate system
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_operator_call_2 =
 R"doc(Compute the position of the target "target_id" for multiple timestamps
@@ -214,7 +281,9 @@ Args:
               Default is 1
 
 Returns:
-    GeolocationLatLonVector containing positions for all timestamps)doc";
+    GeolocationLatLonVector containing positions for all timestamps
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_operator_call_3 =
 R"doc(Compute the position of the target "target_id" for multiple timestamps
@@ -227,11 +296,28 @@ Args:
               Default is 1
 
 Returns:
-    GeolocationLatLonVector containing positions for all timestamps)doc";
+    GeolocationLatLonVector containing positions for all timestamps
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_operator_eq = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_operator_ne = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_printer = R"doc()doc";
 
@@ -241,13 +327,31 @@ R"doc(Set the data of the position system (latitude, longitude)
 Args:
     timestamp: in seconds since epoch
     latitude: latitude in °
-    longitude: longitude in °)doc";
+    longitude: longitude in °
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_set_extrapolation_mode =
 R"doc(Set the extrapolation mode for all interpolators
 
 Args:
-    extrapolation_mode: extrapolate, fail or nearest)doc";
+    extrapolation_mode: extrapolate, fail or nearest
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_NavigationInterpolatorLatLon_to_stream = R"doc()doc";
 

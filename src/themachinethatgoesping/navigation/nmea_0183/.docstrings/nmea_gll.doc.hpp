@@ -42,18 +42,40 @@
 
 
 static const char *mkd_doc_themachinethatgoesping_navigation_nmea_0183_NMEA_GLL =
-R"doc( The NMEA GLL datagram contains time, position, and status. Typically
- received from
-a global navigation satellite system (GNSS device).)doc";
+R"doc(The NMEA GLL datagram contains time, position, and status. Typically
+received from a global navigation satellite system (GNSS device).)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_nmea_0183_NMEA_GLL_NMEA_GLL =
 R"doc(Construct a new nmea gll object from an existing NMEA_Base datagram
 
 Args:
     base: Underlying NMEA_Base datagram
-    check: Check if the NMEA string is valid)doc";
+    check: Check if the NMEA string is valid
 
-static const char *mkd_doc_themachinethatgoesping_navigation_nmea_0183_NMEA_GLL_STREAM_DEFAULT_TOFROM_BINARY_FUNCTIONS = R"doc()doc";
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_nmea_0183_NMEA_GLL_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_nmea_0183_NMEA_GLL_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_nmea_0183_NMEA_GLL_from_stream = R"doc()doc";
 
@@ -69,7 +91,53 @@ static const char *mkd_doc_themachinethatgoesping_navigation_nmea_0183_NMEA_GLL_
 
 static const char *mkd_doc_themachinethatgoesping_navigation_nmea_0183_NMEA_GLL_get_utc_time_string = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_navigation_nmea_0183_NMEA_GLL_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_nmea_0183_NMEA_GLL_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_navigation_nmea_0183_NMEA_GLL_printer = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_nmea_0183_NMEA_GLL_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

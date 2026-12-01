@@ -51,7 +51,9 @@ static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpo
 R"doc(Construct a new i navigationinterpolator interface
 
 Args:
-    extrapolation_mode: extrapolate, fail or nearest)doc";
+    extrapolation_mode: extrapolate, fail or nearest
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_add_target =
 R"doc(add a target sensor with positional offsets
@@ -63,14 +65,27 @@ Args:
     z: z position of the sensor in m, positive down
     yaw: yaw angle of the sensor in °, positive clockwise
     pitch: pitch angle of the sensor in °, positive is bow up
-    roll: roll angle of the sensor in °, positive is port up)doc";
+    roll: roll angle of the sensor in °, positive is port up
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_add_target_2 =
 R"doc(add a target sensor with positional offsets
 
 Args:
     target_id: name of the target sensor
-    sensor_offsets: structure that contains the sensor position)doc";
+    sensor_offsets: structure that contains the sensor position
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_cached_binary_hash = R"doc(cached binary hash, reset on mutation)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_class_name = R"doc()doc";
 
@@ -78,7 +93,25 @@ static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpo
 R"doc(Sort and rebuild all interpolators after deferred merging.
 
 Call this once after all merge_unfinalized() calls are complete. Sorts
-accumulated data and rebuilds splines in O(N*log(N)) total.)doc";
+accumulated data and rebuilds splines in O(N*log(N)) total.
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_from_stream = R"doc()doc";
 
@@ -86,7 +119,26 @@ static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpo
 R"doc(direct reference to the sensor configuration
 
 Returns:
-    SensorConfiguration&)doc";
+    SensorConfiguration&
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_interpolator_attitude = R"doc(interpolator that stores attitude data (pitch and roll))doc";
 
@@ -94,7 +146,9 @@ static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpo
 R"doc(direct reference to the attitude data interpolator
 
 Returns:
-    interpolator_attitude&)doc";
+    interpolator_attitude&
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_interpolator_attitude_3 = R"doc()doc";
 
@@ -104,7 +158,9 @@ static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpo
 R"doc(direct reference to the depth data interpolator
 
 Returns:
-    interpolator_depth&)doc";
+    interpolator_depth&
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_interpolator_depth_3 = R"doc()doc";
 
@@ -114,7 +170,9 @@ static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpo
 R"doc(direct reference to the compass data interpolator
 
 Returns:
-    interpolator_heading&)doc";
+    interpolator_heading&
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_interpolator_heading_3 = R"doc()doc";
 
@@ -126,7 +184,9 @@ static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpo
 R"doc(direct reference to the heave data interpolator
 
 Returns:
-    interpolator_heave&)doc";
+    interpolator_heave&
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_interpolator_heave_3 = R"doc()doc";
 
@@ -137,7 +197,9 @@ R"doc(Merge data from another interpolator. Only works of the
 SensorConfiguration is compatible.
 
 Args:
-    other:)doc";
+    other:
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_merge_unfinalized =
 R"doc(Merge data from another interpolator without sorting or rebuilding
@@ -153,11 +215,28 @@ it avoids the O(N*F*log(N)) cost of sorting after each merge.
 
 Args:
     other: interpolator to merge from (must have compatible sensor
-           configuration))doc";
+           configuration)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_operator_eq = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_operator_ne = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_printer = R"doc()doc";
 
@@ -169,37 +248,61 @@ R"doc(Set the attitude data (no yaw, this is set in set_data_heading)
 Args:
     timestamp: in seconds since epoch
     pitch: in °, positive is bow up
-    roll: in °, positive is port up)doc";
+    roll: in °, positive is port up
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_set_data_depth =
 R"doc(Set the depth data
 
 Args:
     timestamp: in seconds since epoch
-    depth: in meters, positive downwards)doc";
+    depth: in meters, positive downwards
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_set_data_heading =
 R"doc(Set the compass data
 
 Args:
     timestamp: in seconds since epoch
-    heading: in °, positive clockwise (north is 0°))doc";
+    heading: in °, positive clockwise (north is 0°)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_set_data_heave =
 R"doc(Set the heave data
 
 Args:
     timestamp: in seconds since epoch
-    heave: in meters, positive upwards)doc";
+    heave: in meters, positive upwards
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_set_extrapolation_mode =
 R"doc(Set the extrapolation mode for the attitude, compass, heave and depth
 interpolators
 
 Args:
-    extrapolation_mode: extrapolate, fail or nearest)doc";
+    extrapolation_mode: extrapolate, fail or nearest
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_set_sensor_configuration = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_I_NavigationInterpolator_to_stream = R"doc()doc";
 

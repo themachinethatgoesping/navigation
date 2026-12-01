@@ -1,4 +1,4 @@
-//sourcehash: 890062f45bffd800133e18ca2249ad357b4cab51643bc3972b21a9792db7cb26
+//sourcehash: d56a332f0c8402251e983e311635030ec453b34ebc72c4ffeefb74ee3b3aa0b6
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -41,7 +41,6 @@
 #endif
 
 
-static const char *mkd_doc__unnamed_class_at_themachinethatgoesping_navigation_navtools_hpp_778_67 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_compute_latlon_distance_m =
 R"doc(Compute the distance in meters between two latitude-longitude
@@ -57,7 +56,9 @@ Template Args:
     T_float: Floating-point type for latitude and longitude values.
 
 Returns:
-    Distance between the two coordinates in meters.)doc";
+    Distance between the two coordinates in meters.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_compute_latlon_distance_m_2 =
 R"doc(Compute the distance in meters between two latitude-longitude
@@ -71,7 +72,9 @@ Template Args:
     T_latlon_holder: Type that holds latitude and longitude values.
 
 Returns:
-    Distance between the two coordinates in meters.)doc";
+    Distance between the two coordinates in meters.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_compute_latlon_distance_m_3 =
 R"doc(Compute the distance in meters between two latitude-longitude
@@ -86,7 +89,9 @@ Template Args:
                      a pair of floats.
 
 Returns:
-    Distance between the two coordinates in meters.)doc";
+    Distance between the two coordinates in meters.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_compute_latlon_distances_m =
 R"doc(Compute the distances in meters between consecutive latitude-longitude
@@ -102,7 +107,9 @@ Template Args:
                        longitude values as floats.
 
 Returns:
-    Vector of distances between consecutive coordinates in meters.)doc";
+    Vector of distances between consecutive coordinates in meters.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_compute_latlon_distances_m_2 =
 R"doc(Compute the distances in meters between consecutive latitude-longitude
@@ -117,7 +124,9 @@ Template Args:
                  values as a latlon holder type.
 
 Returns:
-    Vector of distances between consecutive coordinates in meters.)doc";
+    Vector of distances between consecutive coordinates in meters.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_cumulative_latlon_distances_m =
 R"doc(Compute the cumulative distances in meters between consecutive
@@ -134,7 +143,9 @@ Template Args:
 
 Returns:
     Vector of cumulative distances between consecutive coordinates in
-    meters.)doc";
+    meters.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_cumulative_latlon_distances_m_2 =
 R"doc(Compute the cumulative distances in meters between consecutive
@@ -150,22 +161,27 @@ Template Args:
 
 Returns:
     Vector of cumulative distances between consecutive coordinates in
-    meters.)doc";
+    meters.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_dms_to_string = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_epsg_from_latlon =
-R"doc(Get the EPSG code (UTMUPS) for a given latitude and longitude. This
-function determines the appropriate UTM/UPS zone and hemisphere for
-the given latitude and longitude, and returns the corresponding EPSG
-code.
+R"doc(Get the EPSG code (UTMUPS) for a given latitude and longitude.
+
+This function determines the appropriate UTM/UPS zone and hemisphere
+for the given latitude and longitude, and returns the corresponding
+EPSG code.
 
 Args:
     lat: latitude in decimal degrees
     lon: longitude in decimal degrees
 
 Returns:
-    std::string)doc";
+    std::string
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_epsg_from_utmups =
 R"doc(Get the EPSG code for a given UTM/UPS zone and hemisphere.
@@ -175,13 +191,17 @@ Args:
     northp: 1 for norhtern hemisphere, 0 for southern hemisphere
 
 Returns:
-    std::string)doc";
+    std::string
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_epsg_wgs84 =
 R"doc(Get the wgs84 epsg object
 
 Returns:
-    std::string)doc";
+    std::string
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_latitude_to_string =
 R"doc(convert a latitude value to a string
@@ -193,7 +213,9 @@ Args:
             degrees°minutes'seconds''N/S)
 
 Returns:
-    converted latitude string)doc";
+    converted latitude string
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_latlon_to_utm =
 R"doc(Convert latitudes and longitudes to utm coordinates using
@@ -206,7 +228,9 @@ Args:
              zone using mean latitude and longitude
 
 Returns:
-    std::tuple<std::vector<double>, std::vector<double>, int, bool>)doc";
+    std::tuple<std::vector<double>, std::vector<double>, int, bool>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_longitude_to_string =
 R"doc(convert a latitude value to a string
@@ -218,7 +242,9 @@ Args:
             degrees°minutes'seconds''N/S)
 
 Returns:
-    converted latitude string)doc";
+    converted latitude string
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_t_latlon_format = R"doc(lat/lon format specifications)doc";
 
@@ -239,7 +265,9 @@ Args:
                          hemisphere
 
 Returns:
-    (list of latitude, list of longitudes))doc";
+    (list of latitude, list of longitudes)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_navtools_utm_to_latlon_2 =
 R"doc(Convert utm coordinates to latitude longitude using Geographic lib
@@ -252,7 +280,9 @@ Args:
                          hemisphere
 
 Returns:
-    (list of latitude, list of longitudes))doc";
+    (list of latitude, list of longitudes)
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

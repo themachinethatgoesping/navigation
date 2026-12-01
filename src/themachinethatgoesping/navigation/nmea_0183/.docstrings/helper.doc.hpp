@@ -48,7 +48,9 @@ Args:
     field: 
 
 Returns:
-    double)doc";
+    double
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_nmea_0183_nmea_longitude_field_to_double =
 R"doc(convert dddmm.mm to double (this is the format used in NMEA 0183)
@@ -57,7 +59,9 @@ Args:
     field: 
 
 Returns:
-    double)doc";
+    double
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

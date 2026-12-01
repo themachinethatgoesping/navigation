@@ -59,7 +59,9 @@ Args:
     easting: in m, positive eastwards
     utm_zone: UTM/UPS zone number
     northern_hemisphere: if true: northern hemisphere, else: southern
-                         hemisphere)doc";
+                         hemisphere
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_SensordataUTM_3 =
 R"doc(Construct an SensordataUTM object from an existing SensordataLocal
@@ -69,12 +71,16 @@ Args:
     data_local: 
     utm_zone: UTM/UPS zone number
     northern_hemisphere: if true: northern hemisphere, else: southern
-                         hemisphere)doc";
+                         hemisphere
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_SensordataUTM_4 =
 R"doc(Construct an SensordataUTM object from an existing SensordataLatLon
 object (this allows for explicit conversion from SensordataLatLon
-class))doc";
+class)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_SensordataUTM_5 =
 R"doc(Construct a new SensordataUTM object
@@ -89,7 +95,32 @@ Args:
     heave: is added to depth in m, positive upwards
     heading: in °, 0° is north, 90° is east
     pitch: in °, positive means bow up
-    roll: in °, positive means port up)doc";
+    roll: in °, positive means port up
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_from_sensordata =
 R"doc(Construct convert a SensordataLatLon Object to UTM
@@ -100,9 +131,28 @@ Args:
              means UPS, positive means a particular UTM zone
 
 Returns:
-    SensordataUTM)doc";
+    SensordataUTM
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_from_stream = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_northern_hemisphere = R"doc()doc";
 
@@ -113,11 +163,42 @@ Args:
     rhs: 
 
 Returns:
-    true if equal false if not equal)doc";
+    true if equal false if not equal
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_operator_ne = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_printer = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_to_sensordata =
 R"doc(Convert a utm sensordatalatlon to an unprojected data
@@ -126,7 +207,9 @@ Args:
     data_utm: 
 
 Returns:
-    SensordataLatLon)doc";
+    SensordataLatLon
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_navigation_datastructures_SensordataUTM_to_stream = R"doc()doc";
 
