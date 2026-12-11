@@ -206,3 +206,7 @@ cython_debug/
 *nogit.*
 # pixi environments
 .pixi
+
+# LTO incremental cache (sibling of builddir)
+lto_cache/
+*/lto_cache/
